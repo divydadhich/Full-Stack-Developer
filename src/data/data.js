@@ -7,18 +7,14 @@ export const portfolioNav = [
   { label: 'Education', href: '/education' },
   { label: 'Contact', href: '/contact' },
 ];
+
 export const hero = {
   firstName: 'Divy',
   surname: 'Dadhich',
   role: 'Full-Stack Developer',
   avatarAlt: 'Divy wearing white headphones, seated behind a silver laptop',
-  welcomeHref: '#about',
-  navigation: [
-    { label: 'Home', href: '#top' },
-    { label: 'About', href: '#about' },
-    { label: 'Work', href: '#work' },
-    { label: 'Contact', href: '#contact' },
-  ],
+  welcomeHref: '/about',
+  touchPrompt: 'Tap to wave',
   poses: {
     idle_front: {
       image: '/avatar/idle.png',
@@ -45,26 +41,83 @@ export const hero = {
 
 export const skills = {
   title: 'Skills',
+  subtitle:
+    'A production-tested MERN stack paired with real-time tooling, cloud storage, and applied AI integration.',
   categories: [
     {
       name: 'Frontend',
-      items: ['React.js', 'Redux', 'JavaScript', 'Tailwind CSS', 'Ant Design'],
+      summary:
+        'Built reusable React component systems across 7+ role-based dashboards on XOTO.ae and 13+ responsive pages for Vani Voice.',
+      items: [
+        { name: 'React.js', level: 'Production' },
+        { name: 'Next.js', level: 'Production' },
+        { name: 'Redux', level: 'Production' },
+        { name: 'JavaScript (ES6+)', level: 'Production' },
+        { name: 'Tailwind CSS', level: 'Production' },
+        { name: 'Ant Design', level: 'Production' },
+        { name: 'HTML5 & CSS3', level: 'Production' },
+      ],
     },
     {
-      name: 'Backend',
-      items: ['Node.js', 'Express.js', 'REST APIs', 'JWT authentication', 'Middleware'],
+      name: 'Backend & APIs',
+      summary:
+        'Designed 45+ RESTful endpoints on XOTO and integrated 25+ endpoints on Vani, secured with JWT authentication, RBAC, and cron jobs.',
+      items: [
+        { name: 'Node.js', level: 'Production' },
+        { name: 'Express.js', level: 'Production' },
+        { name: 'Nest.js', level: 'Familiar' },
+        { name: 'REST APIs', level: 'Production' },
+        { name: 'JWT Authentication', level: 'Production' },
+        { name: 'RBAC & Middleware', level: 'Production' },
+        { name: 'Cron Jobs', level: 'Production' },
+      ],
     },
     {
-      name: 'Database',
-      items: ['MongoDB', 'Mongoose', 'SQL', 'Schema design'],
+      name: 'Data',
+      summary:
+        'Modeled schemas and optimized MongoDB queries to cut API response times and support complex property and lead workflows.',
+      items: [
+        { name: 'MongoDB', level: 'Production' },
+        { name: 'Mongoose', level: 'Production' },
+        { name: 'Schema Design', level: 'Production' },
+        { name: 'Query Optimization', level: 'Production' },
+        { name: 'SQL', level: 'Foundational' },
+      ],
     },
     {
-      name: 'Real-time and Cloud',
-      items: ['Socket.IO', 'WebSockets', 'AWS S3', 'Vercel'],
+      name: 'Real-time & Cloud',
+      summary:
+        'Implemented Socket.IO live updates for 15+ business events and AWS S3 media pipelines on XOTO.ae, deployed on Vercel.',
+      items: [
+        { name: 'Socket.IO', level: 'Production' },
+        { name: 'WebSockets', level: 'Production' },
+        { name: 'AWS S3', level: 'Production' },
+        { name: 'Vercel', level: 'Production' },
+      ],
+    },
+    {
+      name: 'AI',
+      summary:
+        'Shipped an applied image-generation workflow on XOTO.ae; actively exploring LLM application patterns.',
+      items: [
+        { name: 'Image-Generation API (XOTO.ae)', level: 'Applied' },
+        { name: 'OpenAI APIs', level: 'Exploring' },
+        { name: 'LLMs & Prompting', level: 'Exploring' },
+        { name: 'Embeddings', level: 'Exploring' },
+        { name: 'Vector Search', level: 'Exploring' },
+        { name: 'RAG', level: 'Exploring' },
+      ],
     },
     {
       name: 'Tools',
-      items: ['Git', 'GitHub', 'Postman'],
+      summary:
+        'Daily workflow around Git/GitHub collaboration, Postman endpoint verification, and full-stack request debugging.',
+      items: [
+        { name: 'Git', level: 'Production' },
+        { name: 'GitHub', level: 'Production' },
+        { name: 'Postman', level: 'Production' },
+        { name: 'Debugging', level: 'Production' },
+      ],
     },
   ],
 };
@@ -76,21 +129,33 @@ export const experience = {
       company: 'Kotibox Global Technologies',
       role: 'Full Stack Developer',
       dates: 'Nov 2025 – Oct 2026',
+      summary: 'MERN Stack · Real-estate SaaS (XOTO.ae)',
       bullets: [
-        'Built property listing and lead-tracking features across XOTO’s role-based dashboards.',
-        'Developed REST APIs with Node.js and Express, using JWT authentication and role-based authorization.',
-        'Integrated Socket.IO for live updates and AWS S3 for media uploads.',
-        'Connected an image-generation API to a React interface for previewing interior designs from room photos.',
+        'Engineered XOTO.ae, a production real-estate SaaS platform with 7+ role-based dashboards, property listings, and lead-tracking features.',
+        'Designed 45+ RESTful API endpoints with Node.js, Express.js, and MongoDB, secured with JWT authentication and role-based access control (RBAC).',
+        'Implemented Socket.IO real-time updates and cron-based notifications for 15+ business events.',
+        'Incorporated AWS S3 for media uploads, built reusable React.js components, and connected an image-generation API for AI interior design previews.',
       ],
     },
     {
       company: 'Global IT Providers',
       role: 'MERN Stack Developer',
       dates: 'Mar 2025 – Sep 2025',
+      summary: 'MERN Stack Intern · Web Applications & APIs',
       bullets: [
-        'Built responsive React interfaces and connected them to Express APIs.',
-        'Implemented JWT authentication and role-based authorization in MERN applications.',
+        'Built full-stack MERN applications with 15+ RESTful APIs, JWT authentication, and role-based authorization.',
         'Improved API response times by optimizing MongoDB queries and schema design.',
+        'Crafted responsive React.js interfaces connected to backend REST APIs.',
+      ],
+    },
+    {
+      company: 'Seldom India',
+      role: 'Web Designer Trainee',
+      dates: 'May 2023 – Jul 2023',
+      summary: 'Frontend · Responsive Client Websites',
+      bullets: [
+        'Produced responsive client websites using HTML5, CSS3, and JavaScript.',
+        'Delivered UI/UX layout improvements for cleaner cross-device browsing.',
       ],
     },
   ],
@@ -108,11 +173,10 @@ export const profile = {
   availability:
     'Open to Full Stack, MERN and React developer roles worldwide, including remote, hybrid and on-site work.',
   contactLinks: [
-    { label: 'Call +91 70730 91731', href: 'tel:+917073091731' },
-    { label: 'GitHub ↗', href: 'https://github.com/divydadhich' },
-    { label: 'LinkedIn ↗', href: 'https://www.linkedin.com/in/divydadhich' },
-    { label: 'Résumé ↓', href: '/Divy_MERN_Dev_Resume.pdf', download: true },
-    { label: 'Back to top ↑', href: '#top' },
+    { label: 'Call +91 70730 91731', href: 'tel:+917073091731', external: false },
+    { label: 'GitHub', href: 'https://github.com/divydadhich', external: true },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/divydadhich', external: true },
+    { label: 'Résumé (PDF)', href: '/Divy.Dadhich_Dev.pdf', download: 'Divy.Dadhich_Dev.pdf', external: false },
   ],
 };
 
@@ -123,11 +187,16 @@ export const projects = [
     accent: '.ae',
     category: 'Real-estate SaaS',
     description:
-      'I built 15 features across XOTO Grid and Vault, including property listings and lead management for a platform with 7+ role-based dashboards. I also integrated an AI interior design workflow that turns an uploaded room photo into a generated design.',
-    stack: 'React · Express · MongoDB · Socket.IO · AWS S3',
+      'Delivered 15 end-to-end features across XOTO Grid and XOTO Vault, including property listings and lead management for a platform with 7+ role-based dashboards. Combined 25+ REST endpoints with Socket.IO real-time updates, AWS S3 uploads, and an AI interior design workflow that turns an uploaded room photo into a generated design.',
+    highlights: [
+      '7+ role-based dashboards across XOTO Grid and XOTO Vault',
+      '15 end-to-end features including listings, leads, and real-time events',
+      'Room-photo upload connected to an AI image-generation preview flow',
+    ],
+    stack: 'React.js · Node.js · Express.js · MongoDB · Socket.IO · AWS S3',
     href: 'https://xoto.ae/',
     action: 'Visit live project ↗',
-    color: 'bg-[#c4cdb6]',
+    color: 'bg-[#f4e4eb]',
   },
   {
     id: 'vani',
@@ -135,41 +204,91 @@ export const projects = [
     accent: ' Voice',
     category: 'Voice chat application',
     description:
-      'I shipped 13+ responsive React pages, integrated 25+ REST endpoints and coordinated with the Flutter team on mobile integration.',
-    stack: 'React · Node.js · Express · REST APIs',
+      'Developed and deployed 13+ responsive React.js pages to production, integrating 25+ REST API endpoints for user interactions and data handling while coordinating closely with the Flutter team for seamless mobile integration.',
+    highlights: [
+      '13+ responsive React.js screens deployed to production',
+      '25+ REST API endpoints wired for live user interactions',
+      'Cross-team API alignment with the Flutter mobile engineering team',
+    ],
+    stack: 'React.js · Node.js · Express.js · REST APIs',
     href: 'https://play.google.com/store/apps/details?id=com.anantam.vanivoice',
     action: 'View on Google Play ↗',
-    color: 'bg-[#ddd1bd]',
+    color: 'bg-[#ebe3ea]',
   },
 ];
 
 export const education = [
   {
-    date: '2025 · CGPA 8.0',
+    id: 'btech',
+    date: '2025',
+    grade: 'CGPA 8.0',
     title: 'B.Tech in Computer Science',
-    detail: 'Sobhasaria Group of Institutions, Sikar',
+    institution: 'Sobhasaria Group of Institutions, Sikar',
+    summary:
+      'Four-year undergraduate engineering degree focused on computer science fundamentals, data structures, databases, and full-stack software development.',
+    highlights: [
+      'Graduated in 2025 with an 8.0 CGPA',
+      'Applied coursework in DBMS, web technologies, and software engineering to MERN production projects',
+    ],
   },
   {
-    date: '2020 – 2021 · 90%',
+    id: 'higher-secondary',
+    date: '2020 – 2021',
+    grade: '90%',
     title: 'Higher Secondary · PCM',
-    detail: 'Navjeevan Shikshan Sansthan, Sikar',
+    institution: 'Navjeevan Shikshan Sansthan, Sikar',
+    summary:
+      'Completed senior secondary education (RBSE) in Physics, Chemistry, and Mathematics with a 90% aggregate.',
+    highlights: [
+      'RBSE Board · Physics, Chemistry, and Mathematics',
+      '90.00% overall score',
+    ],
   },
   {
-    date: '2018 – 2019 · 76%',
-    title: 'Secondary education',
-    detail: 'Shri Harshnath Shikshan Sansthan, Sikar',
-  },
-  {
-    date: 'January 2023',
-    title: 'Python workshop',
-    detail: 'CETPA Infotech Pvt. Ltd. · Python fundamentals',
-  },
-  {
-    title: 'Certifications',
-    detail:
-      'Full Stack Web Development (MERN) · Global IT Providers, 2025\nWeb Designing · Seldom India, 2023',
+    id: 'secondary',
+    date: '2018 – 2019',
+    grade: '76%',
+    title: 'Secondary Education',
+    institution: 'Shri Harshnath Shikshan Sansthan, Sikar',
+    summary:
+      'Completed secondary school education (RBSE) with a strong foundation in mathematics and science.',
+    highlights: [
+      'RBSE Board · Secondary School Certificate',
+      '76.00% overall score',
+    ],
   },
 ];
+
+export const certifications = [
+  {
+    id: 'mern-cert',
+    type: 'Certification',
+    title: 'Full Stack Web Development (MERN)',
+    issuer: 'Global IT Providers',
+    date: 'Sep 2025',
+    detail:
+      'Completed full-stack MERN training covering React.js, Node.js, Express.js, MongoDB, JWT authentication, and RESTful API architecture.',
+  },
+  {
+    id: 'web-design-cert',
+    type: 'Certification',
+    title: 'Web Designing',
+    issuer: 'Seldom India',
+    date: 'May 2023',
+    detail:
+      'Certified in responsive web design, semantic HTML5, modern CSS3 layouts, and interactive JavaScript UI development.',
+  },
+  {
+    id: 'python-workshop',
+    type: 'Workshop',
+    title: 'Python Fundamentals',
+    issuer: 'CETPA Infotech Pvt. Ltd.',
+    date: 'January 2023',
+    detail:
+      'Hands-on workshop focused on Python syntax, control flow, data structures, and problem-solving fundamentals.',
+  },
+];
+
 export const aboutDetails = {
   availability: 'Open to remote and worldwide opportunities',
   role: 'Full Stack MERN Developer',
@@ -178,21 +297,21 @@ export const aboutDetails = {
     'I build web applications with React, Node.js, Express, and MongoDB. I enjoy owning a feature across the stack: deciding how its data is stored, building the API, and making the interface clear for the person using it.',
   approach: [
     {
-      title: 'Design for the person using it',
+      title: 'Role-based dashboards that stay clear',
       description:
-        'On XOTO, agents, developers, and customers used the same platform for different tasks. I built role-specific dashboards so each user could reach the listings, leads, and actions relevant to them.',
+        'On XOTO.ae, 7+ user roles across XOTO Grid and Vault shared the same platform for different tasks. I built modular React dashboards so agents, developers, and customers each reached the listings, leads, and actions relevant to them.',
     },
     {
-      title: 'Connect the interface to real data',
+      title: 'Reliable APIs from backend to mobile',
       description:
-        'My backend work includes REST API design, JWT authentication, role-based access, MongoDB queries, and AWS S3 uploads. I use Postman to test requests and trace issues between the frontend and backend.',
+        'I designed 45+ REST endpoints with JWT authentication and RBAC on XOTO, and wired 25+ endpoints across 13+ React screens on Vani Voice while aligning contracts with the Flutter mobile team and verifying requests in Postman.',
     },
     {
-      title: 'Make AI features usable',
+      title: 'Usable AI interior design workflows',
       description:
-        'For XOTO’s interior design tool, I connected a room-photo upload to an image-generation API and built the React flow for viewing the result.',
+        'For XOTO’s interior design tool, I connected a room-photo upload pipeline to an image-generation API and built the React interface so users can upload a space and preview generated designs without friction.',
     },
   ],
   aiInterests:
-    'I’m also exploring OpenAI APIs, large language models, prompt engineering, embeddings, vector search, and retrieval-augmented generation.',
+    'Alongside production work, I am exploring OpenAI APIs, large language models, prompt engineering, embeddings, vector search, and retrieval-augmented generation (RAG).',
 };
