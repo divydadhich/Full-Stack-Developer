@@ -237,7 +237,7 @@ export function Hero() {
         <div className="relative z-10 md:pb-10">
           <h1
             id="hero-title"
-            className="font-serif text-[clamp(4.4rem,9vw,9.5rem)] font-normal leading-[0.87] tracking-[-0.07em]"
+            className="font-serif text-[clamp(3.5rem,9vw,9.5rem)] font-normal leading-[0.87] tracking-[-0.07em]"
           >
             {hero.firstName}
             <span className="mt-1 block text-[#c97595]">{hero.surname}</span>
@@ -263,7 +263,7 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="relative mx-auto w-full max-w-[690px] self-end">
+        <div className="relative mx-auto w-full min-w-0 max-w-[690px] self-end">
           <div
             ref={imageRef}
             role="img"
@@ -272,7 +272,7 @@ export function Hero() {
           >
             {!ready && (
               <img
-                src={hero.fallbackImage}
+                src={hero.poses.idle_front.image}
                 alt=""
                 className="absolute inset-0 h-full w-full object-contain object-bottom"
               />

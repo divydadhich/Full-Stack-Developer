@@ -49,7 +49,7 @@ function HomePage() {
   };
 
   return (
-    <div className="overflow-x-clip bg-[#fffcfd] text-[#2d2229] selection:bg-[#f1c9d8]">
+    <div className="min-w-0 overflow-x-clip bg-[#fffcfd] text-[#2d2229] selection:bg-[#f1c9d8]">
       {/* Keep the working cursor-reactive avatar exactly as it is. */}
       <Hero />
 
@@ -59,7 +59,7 @@ function HomePage() {
         className="border-y border-[#eadde3] bg-[#fff8fa]"
       >
         <div
-          className={`${shell} grid gap-7 py-14 md:grid-cols-[0.62fr_1.38fr] md:gap-12 md:py-20`}
+          className={`${shell} grid min-w-0 gap-7 py-14 md:grid-cols-[0.62fr_1.38fr] md:gap-12 md:py-20`}
         >
           <div>
             <h2
@@ -114,7 +114,7 @@ function HomePage() {
           </a>
         </div>
 
-        <div className="grid gap-5 lg:grid-cols-[1.14fr_0.86fr]">
+        <div className="grid min-w-0 gap-5 lg:grid-cols-[1.14fr_0.86fr]">
           {projects.slice(0, 2).map((project) => {
             const isXoto = project.id === 'featured';
             const preview = projectPreview[project.id];
@@ -124,7 +124,7 @@ function HomePage() {
                 key={project.id}
                 href={`/work#${project.id}`}
                 aria-label={`View ${project.name}${project.accent} project details`}
-                className={`group relative isolate flex min-h-[310px] flex-col
+                className={`group relative isolate flex min-h-[310px] min-w-0 flex-col
                   overflow-hidden rounded-[1.5rem] p-6 sm:p-8 lg:min-h-[395px]
                   lg:p-10 focus-visible:outline focus-visible:outline-2
                   focus-visible:outline-offset-4 focus-visible:outline-[#944367]

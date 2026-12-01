@@ -11,7 +11,6 @@ export const hero = {
   firstName: 'Divy',
   surname: 'Dadhich',
   role: 'Full-Stack Developer',
-  fallbackImage: '/divy-dadhich-portrait.jpg',
   avatarAlt: 'Divy wearing white headphones, seated behind a silver laptop',
   welcomeHref: '#about',
   navigation: [
